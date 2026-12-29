@@ -48,7 +48,7 @@ Currently, the weather is: <b> 22°C, <i>few clouds</i></b></br>Today, the sun r
 
 ------------
 <p align="center">
-    Last refresh: Tuesday, December 29 at 08:43 CST<br />
+    Last refresh: Tuesday, December 29 at 17:14 CST<br />
     Create your own by forking my repo!
 </p>
 <p align="center">

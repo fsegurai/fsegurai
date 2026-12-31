@@ -48,7 +48,7 @@ Currently, the weather is: <b> 21°C, <i>scattered clouds</i></b></br>Today, the
 
 ------------
 <p align="center">
-    Last refresh: Wednesday, December 30 at 23:35 CST<br />
+    Last refresh: Thursday, December 31 at 08:03 CST<br />
     Create your own by forking my repo!
 </p>
 <p align="center">
